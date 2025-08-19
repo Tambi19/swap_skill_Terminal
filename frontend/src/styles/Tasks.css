@@ -1,0 +1,48 @@
+.tasks-root {
+  margin-top: 12px;
+}
+
+.tasks-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tasks-title {
+  margin: 0;
+}
+
+.tasks-filters {
+  display: flex;
+  gap: 8px;
+}
+
+.chip {
+  border: none;
+  border-radius: var(--radius-full);
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--color-text-dim);
+}
+
+.chip-active {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-text);
+}
+
+.tasks-loading {
+  margin-top: 16px;
+  color: var(--color-text-dim);
+}
+
+.tasks-error {
+  margin-top: 12px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fecaca;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+
